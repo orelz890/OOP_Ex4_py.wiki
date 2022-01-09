@@ -4,7 +4,7 @@
 
 ## Description
 
-[classes ](https://github.com/orelz890/OOP_Ex3/wiki/Description)
+[classes ](https://github.com/orelz890/OOP_Ex4_py/wiki/classes)
 
 ## Implementation
 
