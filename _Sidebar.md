@@ -6,7 +6,7 @@
 
 [graph](https://github.com/orelz890/OOP_Ex4_py/wiki/graph)
 
-[client](https://github.com/orelz890/OOP_Ex4_py/wiki/graph)
+[client](https://github.com/orelz890/OOP_Ex4_py/wiki/client)
 
 ## Implementation
 
