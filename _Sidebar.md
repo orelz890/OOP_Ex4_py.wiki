@@ -8,7 +8,7 @@
 
 ## Implementation
 
-[Algo_Functions]( https://github.com/orelz890/OOP_Ex3/wiki/functions)
+[Algo](https://github.com/orelz890/OOP_Ex4_py/wiki/algo)
 
 [Structure](https://github.com/orelz890/OOP_Ex3/wiki/Structure)
 
