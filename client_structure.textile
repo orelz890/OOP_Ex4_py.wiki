@@ -1,4 +1,6 @@
-## Client structure:
+# Structure:
+
+## Client
 
 self.client: saves our server!
 
@@ -9,7 +11,7 @@ self.pokemons: a dictionary soring the given pokemon's.
 self.graph_algo: a GraphAlgo storing the given graph.
 
 
-## Client
+## Server
 
 def start_connection(self, ip, port):
 
