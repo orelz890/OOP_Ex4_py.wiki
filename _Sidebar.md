@@ -4,9 +4,9 @@
 
 ## Client Implementation
 
-[Algo]()
+[Algo](https://github.com/orelz890/OOP_Ex4_py/wiki/client_algo)
 
-[Structure]()
+[Structure](https://github.com/orelz890/OOP_Ex4_py/wiki/client%7C_structure)
 
 
 ## Graph
