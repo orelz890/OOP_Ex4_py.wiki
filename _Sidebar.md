@@ -15,3 +15,8 @@
 
 [Input_Example](https://github.com/orelz890/OOP_Ex4_py/wiki/Input&Output)
 
+## How To Run
+
+[Running_Example](https://github.com/orelz890/OOP_Ex4_py/wiki/how_to_run)
+
+
