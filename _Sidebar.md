@@ -19,7 +19,7 @@
 
 ## Results
 
-[Grades]()
+[Grades](https://github.com/orelz890/OOP_Ex4_py/wiki/Results)
 
 ## How To Run
 
