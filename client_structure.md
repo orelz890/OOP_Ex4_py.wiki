@@ -1,4 +1,4 @@
-## Self:
+## Client structure:
 
 self.client: saves our server!
 
