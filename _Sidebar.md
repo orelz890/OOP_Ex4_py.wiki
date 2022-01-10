@@ -6,7 +6,9 @@
 
 [Algo](https://github.com/orelz890/OOP_Ex4_py/wiki/client_algo)
 
-[Server](https://github.com/orelz890/OOP_Ex4_py/wiki/client_structure)
+[Server](https://github.com/orelz890/OOP_Ex4_py/wiki/Server)
+
+[UML](https://github.com/orelz890/OOP_Ex4_py/wiki/client_structure)
 
 
 ## Graph
