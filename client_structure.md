@@ -9,6 +9,11 @@ self.pokemons: a dictionary soring the given pokemon's.
 self.graph_algo: a GraphAlgo storing the given graph.
 
 
+## Client
+
+
+
+
 
 ## UML
 
