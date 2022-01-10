@@ -5,5 +5,5 @@ ava -jar .\Ex4_Server_v0.0.jar <case(0<=int<=15)>
 
 ## Example:
 
-![](https://github.com/orelz890/OOP_Ex4_py/blob/main/how%20to%20run%20Ex4%20pokemonGo.png)
+![](https://github.com/orelz890/OOP_Ex4_py/blob/main/how%20to%20run%20PokemonGo.png)
 
