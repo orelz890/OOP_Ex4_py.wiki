@@ -1,25 +1,46 @@
 # Game Class
+
 ## Functions: process & Abilities
 
-## get_graph:
+## Self:
+self.client: saves our server!
+self.agents: a dictionary soring the given edges. 
+self.pokemons: a dictionary soring the given pokemon's.
+self.graph_algo: a GraphAlgo storing the given graph.
 
-returns the directed graph on which the algorithm works on.
 
-## load_from_json:
+## load_game_data:
 
-Loads a graph from a json file.
+Input: self & 3 json str given from the server
+OutPut: None
+* agents_str = string storing a json data about the given agents.
+* pokemons_str = string storing a json data about the given pokemons.
+* graph_str = string storing a json data about the given graph.
 
-## save_to_json:
+In the process of extracting the relevant data from the pokemons_str,
+it also finds the edge on the graph were the pokemon lies and set his src & dest accordingly.
 
-Saves the graph in JSON format to a file
+**We use this function Every iteration in order to be coherent with the current server state.**
 
-## shortest_path:
+## allocate_all:
 
-Returns the shortest path from node id1 to node id2 using Dijkstra's Algorithm (total cost(weight), list(path))
+Ingut: self
+output: None
+Goes through all the agent. For each, sends to priority_allocation function to get his next step.
 
-The Idea for this function is also based on the Dijkstra's algorithm.
+## priority_allocation:
 
-**Mission** -> Return the list of nodes which represent the shortest path from a given src node to the given dest                 And the path cost(weight).
+Input: self, agent.
+outPut: None
+Given an agent, allocates the pokemon with the highest priority to him (dist/value == priority).
+When allocated, he will not change course for any one!
+The allocation is preformed by this function but, in order to move forward,
+it sends the agent and next step fund to update_agent_task function.
+
+## update_agent_task
+
+Input: self, agent, next step.
+output: None
 
 **Implementation:**
 
