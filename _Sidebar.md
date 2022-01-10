@@ -2,9 +2,11 @@
 
 [Home](https://github.com/orelz890/OOP_Ex4_py/wiki)
 
-## Implementation
+## Client Implementation
 
+[Algo]()
 
+[Structure]()
 
 
 ## Graph
@@ -14,6 +16,10 @@
 [Structure](https://github.com/orelz890/OOP_Ex4_py/wiki/Graph-structure)
 
 [Input_Example](https://github.com/orelz890/OOP_Ex4_py/wiki/Input&Output)
+
+## Results
+
+[Grades]()
 
 ## How To Run
 
