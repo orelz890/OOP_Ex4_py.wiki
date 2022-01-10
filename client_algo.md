@@ -40,7 +40,8 @@ Goes through all the agent. For each, sends to priority_allocation function to g
 ## priority_allocation:
 
 Input: self, agent.
-outPut: None
+
+output: None
 
 Given an agent, allocates the pokemon with the highest priority to him (dist/value == priority).
 
