@@ -1,5 +1,5 @@
 
-## Server
+## Client Class is the server
 
 def start_connection(self, ip, port):
 
