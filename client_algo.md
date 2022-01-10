@@ -16,7 +16,7 @@ self.graph_algo: a GraphAlgo storing the given graph.
 
 Input: self & 3 json str given from the server
 
-OutPut: None
+Output: None
 
 * agents_str = string storing a json data about the given agents.
 
@@ -32,7 +32,8 @@ it also finds the edge on the graph were the pokemon lies and set his src & dest
 ## allocate_all:
 
 Ingut: self
-output: None
+
+Output: None
 
 Goes through all the agent. For each, sends to priority_allocation function to get his next step.
 
